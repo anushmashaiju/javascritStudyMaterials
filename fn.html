@@ -1,0 +1,207 @@
+<!-- dark and white mode
+ <!DOCTYPE html>
+<html>
+<head>
+  <title>Dark Mode</title>
+  <style>
+    body.dark { 
+        background-color: black; 
+        color: white; 
+    }
+  </style>
+</head>
+<body>
+  <button id="modeBtn">Toggle Dark Mode</button>
+  <p>Hello, this is some text!</p>
+
+  <script>
+    const btn = document.getElementById("modeBtn");
+    btn.addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+    });
+  </script>
+</body>
+</html> -->
+
+
+<!-- counter
+<!DOCTYPE html>
+<html>
+<head><title>Counter</title></head>
+<body>
+  <h1 id="count">0</h1>
+  <button id="increase">+</button>
+  <button id="decrease">-</button>
+
+  <script>
+    let count = 0;
+    const display = document.getElementById("count");
+
+    document.getElementById("increase").addEventListener("click", () => {
+      count++;
+      display.textContent = count;
+    });
+
+    document.getElementById("decrease").addEventListener("click", () => {
+      count--;
+      display.textContent = count;
+    });
+  </script>
+</body>
+</html> -->
+
+
+<!-- hide the para when button clicked
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle Text</title>
+  <style>
+    .hidden { 
+    display: none; 
+}
+</style>
+</head>
+<body>
+  <button id="toggleBtn">Show/Hide Text</button>
+  <p id="text">Hello World!</p>
+
+  <script>
+    const btn = document.getElementById("toggleBtn");
+    const text = document.getElementById("text");
+
+    btn.addEventListener("click", () => {
+      text.classList.toggle("hidden");
+    });
+  </script>
+</body>
+</html> -->
+
+
+<!-- change background in box when button clicked
+<!DOCTYPE html>
+<html>
+<head><title>Change Background</title></head>
+<style>
+    .container{
+        width:250px;
+        height:120px;
+             border: 3px solid black;  
+             background-color:yellow;
+    }
+</style>
+<body>
+    <div class="container" id="box">
+
+    </div>
+  <button id="colorBtn" onclick="changeclr()">Change Color</button>
+
+  <script>
+      let isRed=false
+ function changeclr() {
+  if(isRed){
+    document.getElementById("box").style.backgroundColor="green"
+  }
+  else{
+     document.getElementById("box").style.backgroundColor="red"
+  }
+  isRed = !isRed; 
+ }
+    
+  </script>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+  <style>
+    #page2 { display: none; }  /* hide page2 initially */
+  </style>
+<body>
+    <div id="page1">
+    <h1>page 1</h1>
+    <button onclick="go(2)">Go to page2</button>
+</div>
+
+<div id="page2">
+    <h1>page 2</h1>
+    <button onclick="go(1)">Go to page1</button>
+    </div>
+</body>
+<script>
+function go(pageNum){
+    if (pageNum===2){
+    document.getElementById("page1").style.display="none"
+document.getElementById("page2").style.display="block"
+ } else {
+   
+document.getElementById("page1").style.display="block"
+    document.getElementById("page2").style.display="none"
+}
+}
+</script>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toggle Page with Event Listener</title>
+  <style>
+    .hidden {
+      display: none;
+    }
+    .visible {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div id="page1" class="visible">
+    <h1>Page 1</h1>
+    <button id="btn1">Go to Page 2</button>
+  </div>
+
+  <div id="page2" class="hidden">
+    <h1>Page 2</h1>
+    <button id="btn2">Go to Page 1</button>
+  </div>
+
+  <script>
+    const page1 = document.getElementById("page1");
+    const page2 = document.getElementById("page2");
+    const btn1 = document.getElementById("btn1");
+    const btn2 = document.getElementById("btn2");
+
+    btn1.addEventListener("click", () => {
+      page1.classList.replace("visible", "hidden");
+      page2.classList.replace("hidden", "visible");
+    });
+
+    btn2.addEventListener("click", () => {
+      page2.classList.replace("visible", "hidden");
+      page1.classList.replace("hidden", "visible");
+    });
+  </script>
+</body>
+</html> 
+
+show and hide paragraph
+-->
+
+<button id="btn">click me</button>
+<script>
+  let b = document.getElementById('btn')
+
+  b.addEventListener('click',()=>{
+    b.style.backgroundColor="red"
+  })
+</script>

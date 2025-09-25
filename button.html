@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>helloo</h1>
+    <p>how are you</p>
+    <h1>hiii</h1>
+    <!-- <button onclick="show()">click me</button> -->
+    <div id="output"></div>
+    <button>Click Me</button>
+<script>
+function show() {
+    let output = "Button clicked\n";
+
+    var a = 1, b = 7, sum = a + b;
+    output += "Sum: " + sum + "\n";
+
+    const c = 4;
+    output += "Number: " + c + "\n";
+
+    output += c % 2 == 0 ? "Number is even\n" : "Number is odd\n";
+
+    for (let i = 0; i <= b; i++) {
+        output += i + "\n";
+    }
+
+    document.getElementById("output").textContent = output;
+}
+
+ // ✅ Select all <h1> elements and change their color
+    let headings = document.querySelectorAll("h1");
+    headings.forEach(h => {
+        h.style.color = "blue"; 
+    });
+
+    // ✅ Select and update the <p> element
+    let para = document.querySelector("p");
+    console.log(para.textContent); 
+    para.textContent = "Updated text!"; 
+
+    // ✅ Button Click Event
+    let button = document.querySelector("button");
+    button.addEventListener("click", function () {             //anonymous function(means no name) or callback function
+        alert("Button clicked!");  
+    });
+
+</script>
+</body>
+</html>
